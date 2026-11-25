@@ -1,0 +1,10 @@
+baseline/
+
+# Ignore generated scan data
+logs/
+
+# Ignore backup scripts
+*.backup.sh
+
+# Ignore temporary files
+*.tmp
